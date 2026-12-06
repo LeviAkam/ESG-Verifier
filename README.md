@@ -90,7 +90,7 @@ esg-verifier/
 ### 1. 环境准备与依赖安装
 
 ```bash
-git clone https://github.com/your-id/esg-verifier.git
+git clone https://github.com/LeviAkam/ESG-Verifier.git
 cd esg-verifier
 python -m venv .venv
 source .venv/bin/activate  # Windows: .venv\Scripts\activate
