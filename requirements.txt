@@ -1,0 +1,16 @@
+# PDF 解析与表格提取
+pdfplumber>=0.11.0
+reportlab>=4.2.0
+
+# 检索与分词
+rank-bm25>=0.2.2
+jieba>=0.42.1
+numpy>=1.26.0
+
+# LLM SDK 与数据结构校验
+openai>=1.40.0
+pydantic>=2.8.0
+python-dotenv>=1.0.1
+
+# 可视化前端（阶段 4）
+streamlit>=1.37.0
